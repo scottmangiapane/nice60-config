@@ -1,0 +1,5 @@
+config NICE60_LOCAL_RESET
+    bool "Restart the keyboard with Fn+Shift+B, even without the dongle"
+    default y
+    depends on BOARD_NICE60 && ZMK_SPLIT && !ZMK_SPLIT_ROLE_CENTRAL
+    select REBOOT
