@@ -2,6 +2,8 @@
 
 This repository contains the ZMK firmware configuration for the nice!60 keyboard and the `nrf52840_mdk_usb_dongle` wireless dongle.
 
+![nice!60 keyboard with blue and white keycaps next to its white USB dongle](images/keyboard.png)
+
 ## Building Firmware Locally
 
 This project includes a script to build the firmware locally using Docker.
