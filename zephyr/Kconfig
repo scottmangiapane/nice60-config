@@ -3,3 +3,9 @@ config NICE60_LOCAL_RESET
     default y
     depends on BOARD_NICE60 && ZMK_SPLIT && !ZMK_SPLIT_ROLE_CENTRAL
     select REBOOT
+
+config NICE60_RECONNECT
+    bool "Keep retrying when the keyboard loses its connection to the dongle"
+    default y
+    depends on BOARD_NICE60 && ZMK_SPLIT_BLE && !ZMK_SPLIT_ROLE_CENTRAL
+    select REBOOT

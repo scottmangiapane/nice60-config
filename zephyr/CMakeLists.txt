@@ -1,5 +1,6 @@
-if(CONFIG_NICE60_LOCAL_RESET)
+if(CONFIG_NICE60_LOCAL_RESET OR CONFIG_NICE60_RECONNECT)
   zephyr_library()
-  zephyr_library_sources(${CMAKE_CURRENT_LIST_DIR}/../src/local_reset.c)
+  zephyr_library_sources_ifdef(CONFIG_NICE60_LOCAL_RESET ${CMAKE_CURRENT_LIST_DIR}/../src/local_reset.c)
+  zephyr_library_sources_ifdef(CONFIG_NICE60_RECONNECT ${CMAKE_CURRENT_LIST_DIR}/../src/reconnect.c)
   zephyr_library_include_directories(${CMAKE_SOURCE_DIR}/include)
 endif()
